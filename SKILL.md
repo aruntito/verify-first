@@ -151,6 +151,19 @@ Stop before the damage spreads. For verify-first, first protect what cannot be r
 
 **How do I know it worked?** The last step is done and evidenced: **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better. If you cannot point to that evidence, it is not done yet.
 
+## Trigger phrases
+
+Use verify-first when the request sounds like: "facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof", "help me with verify first", or any task where skipping **Name the claim.** Write down exactly what would have to be true: this fact, this number, this status, in this place, at this time would cause rework. If none of those match, another skill probably owns it.
+
+## Output format
+
+Report in this order: what was done, evidence checked, what is still uncertain, next step and owner. For verify-first, the evidence must cover the final step: **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better.
+
+## Before and after
+
+Before: output looks finished, nobody can prove it, mistakes surface late.
+After verify-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+
 ## Related skills
 
 Pair verify-first with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
