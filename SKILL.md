@@ -1,6 +1,6 @@
 ---
 name: verify-first
-description: "Check AI output and real-world state before calling anything done, true or live. Use after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. Covers Name the claim.** Write down exactly what would have to be true; Find primary evidence.** The live page, the actual record, the run; Check currency.** Evidence expires. Confirm the version, commit,; Check the negative space.** Look for what would prove the claim. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money."
+description: "Check AI output and real-world state before calling anything done, true or live. Use after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. Covers Name the claim.** Write down exactly what would have to be true; Find primary evidence.** The live page, the actual record, the run; Check currency.** Evidence expires. Confirm the version, commit,; Check the negative space.** Look for what would prove the claim. For anyone doing verify first with an AI agent who wants it right first time."
 license: MIT
 metadata:
   author: Arun Dharavath
@@ -73,11 +73,11 @@ Read it top to bottom. Each box in verify first must leave evidence the next box
 
 Scenario: you are after any AI-generated answer, code, research or completed task, when facts, numbers, sources or status will be relied on, and whenever a success message is being treated as proof. A careful run:
 
-1. **Name the claim.** Write down exactly what would have to be true: this fact, this number, this status, in this place, at this time.. Evidence noted before moving on.
-2. **Find primary evidence.** The live page, the actual record, the run output, the confirmation with a reference number, the source document. A summary of evidence is not evidence.. Evidence noted before moving on.
-3. **Check currency.** Evidence expires. Confirm the version, commit, date or state you checked is still the current one.. Evidence noted before moving on.
-4. **Check the negative space.** Look for what would prove the claim wrong: the suite that never ran, the route that still shows the old design, the reply that already arrived.. Evidence noted before moving on.
-5. **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better.. Evidence noted before moving on.
+1. **Name the claim.** Write down exactly what would have to be true: this fact, this number, this status, in this place, at this time..
+2. **Find primary evidence.** The live page, the actual record, the run output, the confirmation with a reference number, the source document. A summary of evidence is not evidence..
+3. **Check currency.** Evidence expires. Confirm the version, commit, date or state you checked is still the current one..
+4. **Check the negative space.** Look for what would prove the claim wrong: the suite that never ran, the route that still shows the old design, the reply that already arrived..
+5. **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better..
 
 The output is the verify-first result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -91,11 +91,11 @@ The output is the verify-first result plus its evidence trail: checked, changed,
 
 ## Finish checklist
 
-- [ ] Name the claim Write down exactly what wou
-- [ ] Find primary evidence The live page the ac
-- [ ] Check currency Evidence expires Confirm th
-- [ ] Check the negative space Look for what wou
-- [ ] Label what remains Verified reported by so
+- [ ] **Name the claim.** Write down exactly what would have to be true: this fact, this number, this status, in this place, at this time
+- [ ] **Find primary evidence.** The live page, the actual record, the run output, the confirmation with a reference number, the source document. A summary of evidence is not evidence
+- [ ] **Check currency.** Evidence expires. Confirm the version, commit, date or state you checked is still the current one
+- [ ] **Check the negative space.** Look for what would prove the claim wrong: the suite that never ran, the route that still shows the old design, the reply that already arrived
+- [ ] **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -110,7 +110,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 8. Description length: 748 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 614 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for verify first: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -161,8 +161,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After verify-first: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: **Name the claim.** Write down exactly what would have to be true: this fact, this number, this status, in this place, at this time skipped, output looks finished, mistakes surface late.
+After verify-first: **Label what remains.** Verified, reported by someone else, assumed, or untested. Never upgrade a label to make a report sound better is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
