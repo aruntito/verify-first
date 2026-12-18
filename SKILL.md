@@ -4,7 +4,7 @@ description: "Check AI output and real-world state before calling anything done,
 license: MIT
 metadata:
   author: Arun Dharavath
-  version: "0.1.0"
+  version: "1.3.0"
 ---
 
 # Verify Before You Claim
@@ -36,6 +36,10 @@ For facts and research: open the source, check who produced it and when, and pre
 - When a check fails, report the failure plainly with the evidence, then fix or escalate. Do not bury it under progress language.
 - Keep counts per state, never one blended progress number.
 - Teach as you go, in one line: show the evidence you checked, so the user learns what proof looks like.
+
+## Always-on reflex
+
+Before claiming done, name the exact state proved: created, submitted, published, merged, deployed or verified live. Check the live result, not the success screen. If proof is missing, say pending or blocked plainly.
 
 ## When to use this
 
